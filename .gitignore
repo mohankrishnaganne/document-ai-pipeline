@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# FAISS index (large binary files)
+*.index
+*.pkl
+
+# Data files
+data/samples/
+data/outputs/
+
+# Docker
+*.zip
+
+# AWS
+trust-policy.json
+s3-notification.json
+lambda_package*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# Model cache
+models/
